@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mitchiapp/mitchi",
+  "title": "Mitchi",
+  "description": "Plan social posts, save private drafts, schedule approved posts and check delivery in Mitchi.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/mitchiapp/mitchi-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://mitchi.app/features/social-media-mcp",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/mitchiapp/mitchi-mcp/main/assets/mitchi.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.mitchi.app" }
+  ]
+}

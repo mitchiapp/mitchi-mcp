@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "mitchi": { "type": "http", "url": "https://mcp.mitchi.app" }
+  }
+}

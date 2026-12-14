@@ -1,0 +1,15 @@
+{
+  "mcp": {
+    "servers": {
+      "mitchi": {
+        "url": "https://mcp.mitchi.app",
+        "transport": "streamable-http",
+        "auth": "oauth",
+        "enabled": true,
+        "toolFilter": {
+          "include": ["get_workspace", "list_channels", "get_channel_capabilities", "list_media", "get_media", "create_draft", "get_draft", "validate_draft", "submit_post", "get_delivery", "cancel_post"]
+        }
+      }
+    }
+  }
+}

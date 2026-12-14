@@ -1,0 +1,6 @@
+.env*
+.mcpregistry*
+*.pem
+*.key
+node_modules/
+.DS_Store
